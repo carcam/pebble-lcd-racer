@@ -1,0 +1,37 @@
+{
+  "name": "lcd-racer",
+  "author": "Carlos Cámara",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "LCD Racer",
+    "uuid": "6b1f3c2e-8a47-4d1e-9c55-2f0a7e9b4d13",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "diorite",
+      "flint",
+      "emery",
+      "basalt",
+      "aplite"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  }
+}
