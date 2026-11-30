@@ -2,6 +2,7 @@
 
 **Name:** LCD Racer
 **Category:** Games
+**Store page:** https://apps.repebble.com/cbe38f74149e4e698192a9da
 
 ## Description
 

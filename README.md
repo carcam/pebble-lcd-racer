@@ -4,6 +4,8 @@ A three-lane dodging game for Pebble watches, in the style of the pocket LCD gam
 
 **Project page:** https://carcam.github.io/pebble-lcd-racer/
 
+**Pebble app store:** https://apps.repebble.com/cbe38f74149e4e698192a9da
+
 ![LCD Racer banner](store/banner-720x320.png)
 
 ## How to play
