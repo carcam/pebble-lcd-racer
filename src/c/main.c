@@ -363,6 +363,20 @@ static void click_config(void *ctx) {
   window_single_click_subscribe(BUTTON_ID_BACK, back_click);
 }
 
+// ---------------------------------------------------------------- touch
+
+// On touch watches (Pebble Time 2, Pebble Round 2): tap the left or right half
+// of the screen to change lane. Outside a game, any tap starts or resumes.
+static void touch_handler(const TouchEvent *event, void *context) {
+  if (event->type != TouchEvent_Touchdown || event->non_navigational) return;
+  if (s_state == ST_PLAY) {
+    GRect b = layer_get_bounds(s_canvas);
+    move(event->x < b.size.w / 2 ? -1 : +1);
+  } else if (s_state != ST_CRASH) {
+    select_click(NULL, NULL);
+  }
+}
+
 // ---------------------------------------------------------------- app
 
 static void focus_handler(bool in_focus) {
@@ -395,11 +409,13 @@ static void init(void) {
   });
   window_stack_push(s_window, true);
   app_focus_service_subscribe(focus_handler);
+  touch_service_subscribe(touch_handler, NULL);
 }
 
 static void deinit(void) {
   if (s_timer) app_timer_cancel(s_timer);
   app_focus_service_unsubscribe();
+  touch_service_unsubscribe();
   window_destroy(s_window);
 }
 

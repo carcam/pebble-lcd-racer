@@ -11,6 +11,7 @@ A three-lane dodging game for Pebble watches, in the style of the pocket LCD gam
 - **Down**: move one lane right
 - **Select**: start, pause and resume
 - **Back**: pause during a game, exit from the menus
+- **Touch** (Pebble Time 2): tap the left or right half of the screen to change lane; outside a game, any tap starts or resumes
 
 You have 3 lives. Each car you dodge scores a point and speeds the game up (from 650 ms to 170 ms per step). From 9 points on, two cars can come at once, but there is always a gap. Your best score is saved on the watch, and the game pauses itself when a notification arrives.
 
